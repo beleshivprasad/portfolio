@@ -13,52 +13,39 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Shivprasad Bele - Full-Stack Developer",
+  title: "Shivprasad Bele | Frontend Engineer",
   description:
-    "Welcome to my portfolio! Full Stack Software Engineer with 3 years of experience in scalable web app development. Proficient in React.js, Next.js (frontend), and Node.js, Express (backend). Experienced in API design, UI/UX, clean coding practices, and team collaboration.",
+    "Frontend Engineer with 4 years of experience building scalable, high-performance web applications using React.js, Next.js, and TypeScript. Specialized in reusable component libraries, micro-frontend architectures, and schema-driven UI platforms for enterprise applications.",
   keywords: [
-    "Full-Stack Developer",
-    "Software Engineer",
+    "Frontend Engineer",
     "Frontend Development",
-    "Backend Development",
     "React",
     "Next.js",
-    "Node.js",
     "TypeScript",
-    "Database Design",
-    "API Development",
-    "Cloud Solutions",
-    "DevOps",
-    "System Architecture",
+    "Micro-Frontend Architecture",
+    "Schema-Driven UI",
+    "Component Libraries",
+    "Redux Toolkit",
+    "React Query",
+    "Performance Optimization",
     "Web Development",
     "Shivprasad Bele",
   ],
   authors: [{ name: "Shivprasad Bele" }],
   creator: "Shivprasad Bele",
   openGraph: {
-    title: "Shivprasad Bele - Full-Stack Developer Portfolio",
+    title: "Shivprasad Bele | Frontend Engineer",
     description:
-      "Passionate full-stack developer creating complete web solutions. Explore my projects and technical expertise across the entire development stack.",
-    url: "https://your-domain.com",
+      "Frontend engineer focused on scalable React platforms, micro-frontends, and schema-driven UI systems for enterprise applications.",
     siteName: "Shivprasad Bele - Portfolio",
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Shivprasad Bele - Full-Stack Developer Portfolio",
-      },
-    ],
     locale: "en_US",
     type: "website",
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Shivprasad Bele - Full-Stack Developer",
+    card: "summary",
+    title: "Shivprasad Bele | Frontend Engineer",
     description:
-      "Passionate full-stack developer creating complete web solutions. Explore my projects and technical expertise across the entire development stack.",
-    creator: "@yourusername",
-    images: ["/og-image.jpg"],
+      "Frontend engineer focused on scalable React platforms, micro-frontends, and schema-driven UI systems for enterprise applications.",
   },
   robots: {
     index: true,

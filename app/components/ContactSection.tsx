@@ -13,14 +13,13 @@ export default function ContactSection() {
           className="space-y-8"
         >
           <h2 className="text-3xl font-bold">
-            Let&apos;s Build Something Amazing
+            Let&apos;s Build Scalable Frontend Systems
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
-            Looking for a full-stack developer who can architect and implement
-            complete solutions? Let&apos;s discuss your project.
+            Looking for support with React platforms, reusable UI systems, or
+            frontend architecture for enterprise applications? Let&apos;s talk.
           </p>
 
-          {/* Location */}
           <div className="flex items-center justify-center gap-2 text-gray-400">
             <svg
               className="w-5 h-5"
@@ -44,7 +43,6 @@ export default function ContactSection() {
             <span>Pune, India</span>
           </div>
 
-          {/* Contact Buttons */}
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <a
               href="mailto:shivprasad.m.bele@gmail.com"
@@ -57,8 +55,9 @@ export default function ContactSection() {
               Get in Touch
             </a>
             <a
-              href="https://drive.google.com/file/d/1qmQET4-dQC7LYnIfY-VG7agcg15odycV/view?usp=sharing"
+              href="https://drive.google.com/file/d/13Y0jIen6_obtmnj1tml-iYMhhsshvjV_/view?usp=sharing"
               target="_blank"
+              rel="noopener noreferrer"
               className="px-8 py-3 bg-black border border-gray-800 rounded-lg font-medium hover:bg-gray-900 transition-colors inline-flex items-center justify-center gap-2"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
@@ -77,7 +76,6 @@ export default function ContactSection() {
             </a>
           </div>
 
-          {/* Social Links */}
           <div className="flex justify-center gap-6">
             <a
               href="https://github.com/beleshivprasad"

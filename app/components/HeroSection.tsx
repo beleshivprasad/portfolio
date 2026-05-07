@@ -4,8 +4,8 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 
 export default function HeroSection() {
-  const [selectedStack, setSelectedStack] = useState<
-    "frontend" | "backend" | "devops" | null
+  const [selectedFocus, setSelectedFocus] = useState<
+    "architecture" | "platforms" | "performance" | null
   >(null);
 
   return (
@@ -25,16 +25,18 @@ export default function HeroSection() {
               Shivprasad Bele
             </h1>
             <h2 className="text-2xl md:text-4xl font-bold text-white">
-              Full Stack Developer
+              Frontend Engineer
             </h2>
-            <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto">
-              Full Stack Software Engineer with 3 years of experience in
-              scalable web app development. Proficient in React.js, Next.js
-              (frontend), and Node.js, Express (backend). Experienced in API
-              design, UI/UX, clean coding practices, and team collaboration.{" "}
+            <p className="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto">
+              Frontend Engineer with 4 years of experience building scalable,
+              high-performance web applications using React.js, Next.js, and
+              TypeScript. Specialized in reusable component libraries,
+              micro-frontend architectures, and schema-driven UI platforms for
+              enterprise applications.
             </p>
             <p className="text-base md:text-lg text-gray-500 max-w-2xl mx-auto">
-              Software Enginner at <span className="text-blue-400">Josh Software Pvt Ltd</span>
+              Frontend Engineer at{" "}
+              <span className="text-blue-400">Josh Software Pvt. Ltd.</span>
             </p>
           </div>
           <div className="flex flex-wrap justify-center gap-2 md:gap-3 mb-6 md:mb-8">
@@ -42,15 +44,17 @@ export default function HeroSection() {
               TypeScript
             </span>
             <span className="px-3 md:px-4 py-1.5 md:py-2 bg-purple-500/10 rounded-full text-purple-400 text-xs md:text-sm">
-              React & Next.js
+              React.js and Next.js
             </span>
             <span className="px-3 md:px-4 py-1.5 md:py-2 bg-teal-500/10 rounded-full text-teal-400 text-xs md:text-sm">
-              Node.js
+              Micro-Frontends
+            </span>
+            <span className="px-3 md:px-4 py-1.5 md:py-2 bg-amber-500/10 rounded-full text-amber-400 text-xs md:text-sm">
+              Schema-Driven UI
             </span>
           </div>
         </motion.div>
 
-        {/* Interactive System Architecture */}
         <div className="w-full max-w-5xl mx-auto relative px-2 md:px-4">
           <motion.div
             initial={{ opacity: 0 }}
@@ -58,61 +62,87 @@ export default function HeroSection() {
             transition={{ delay: 0.3 }}
             className="bg-gray-900/50 backdrop-blur-sm rounded-lg border border-gray-800 p-4 md:p-8"
           >
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8">
-              {/* Frontend Layer */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
               <div
                 className={`p-4 md:p-6 rounded-lg transition-colors border-2 ${
-                  selectedStack === "frontend"
+                  selectedFocus === "architecture"
                     ? "bg-blue-500/20 border-blue-500/50"
                     : "bg-gray-800/50 hover:bg-gray-800/80 border-transparent"
                 }`}
-                onMouseEnter={() => setSelectedStack("frontend")}
-                onMouseLeave={() => setSelectedStack(null)}
+                onMouseEnter={() => setSelectedFocus("architecture")}
+                onMouseLeave={() => setSelectedFocus(null)}
               >
                 <h3 className="text-lg md:text-xl font-semibold mb-3 md:mb-4 text-blue-400">
-                  Frontend Development
+                  Architecture
                 </h3>
                 <ul className="space-y-1.5 md:space-y-2 text-xs md:text-sm text-gray-400">
                   <li className="flex items-center gap-2">
                     <div className="w-1.5 h-1.5 bg-blue-500 rounded-full" />
-                    Modern React Architectures
+                    Micro-frontend module design
                   </li>
                   <li className="flex items-center gap-2">
                     <div className="w-1.5 h-1.5 bg-blue-500 rounded-full" />
-                    Performance Optimization
+                    Generic host application frameworks
                   </li>
                   <li className="flex items-center gap-2">
                     <div className="w-1.5 h-1.5 bg-blue-500 rounded-full" />
-                    Responsive & Interactive UIs
+                    Reusable component libraries
                   </li>
                 </ul>
               </div>
 
-              {/* Backend Layer */}
               <div
                 className={`p-4 md:p-6 rounded-lg transition-colors border-2 ${
-                  selectedStack === "backend"
+                  selectedFocus === "platforms"
                     ? "bg-purple-500/20 border-purple-500/50"
                     : "bg-gray-800/50 hover:bg-gray-800/80 border-transparent"
                 }`}
-                onMouseEnter={() => setSelectedStack("backend")}
-                onMouseLeave={() => setSelectedStack(null)}
+                onMouseEnter={() => setSelectedFocus("platforms")}
+                onMouseLeave={() => setSelectedFocus(null)}
               >
                 <h3 className="text-lg md:text-xl font-semibold mb-3 md:mb-4 text-purple-400">
-                  Backend Development
+                  UI Platforms
                 </h3>
                 <ul className="space-y-1.5 md:space-y-2 text-xs md:text-sm text-gray-400">
                   <li className="flex items-center gap-2">
                     <div className="w-1.5 h-1.5 bg-purple-500 rounded-full" />
-                    API Design & Development
+                    Schema-driven rendering engines
                   </li>
                   <li className="flex items-center gap-2">
                     <div className="w-1.5 h-1.5 bg-purple-500 rounded-full" />
-                    Database Architecture
+                    Dynamic forms and configurable layouts
                   </li>
                   <li className="flex items-center gap-2">
                     <div className="w-1.5 h-1.5 bg-purple-500 rounded-full" />
-                    Real-time Systems
+                    Hierarchical data interfaces
+                  </li>
+                </ul>
+              </div>
+
+              <div
+                className={`p-4 md:p-6 rounded-lg transition-colors border-2 ${
+                  selectedFocus === "performance"
+                    ? "bg-teal-500/20 border-teal-500/50"
+                    : "bg-gray-800/50 hover:bg-gray-800/80 border-transparent"
+                }`}
+                onMouseEnter={() => setSelectedFocus("performance")}
+                onMouseLeave={() => setSelectedFocus(null)}
+              >
+                <h3 className="text-lg md:text-xl font-semibold mb-3 md:mb-4 text-teal-400">
+                  Performance
+                </h3>
+                <ul className="space-y-1.5 md:space-y-2 text-xs md:text-sm text-gray-400">
+                  <li className="flex items-center gap-2">
+                    <div className="w-1.5 h-1.5 bg-teal-500 rounded-full" />
+                    Lazy loading and code splitting
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <div className="w-1.5 h-1.5 bg-teal-500 rounded-full" />
+                    Optimized state management
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <div className="w-1.5 h-1.5 bg-teal-500 rounded-full" />
+                    Maintainable frontend tooling
                   </li>
                 </ul>
               </div>
